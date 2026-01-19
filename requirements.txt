@@ -1,0 +1,14 @@
+pandas
+numpy
+scikit-learn
+lifelines
+matplotlib
+plotly
+streamlit
+joblib
+requests
+torch
+torchvision
+pillow
+opencv-python
+pytest
